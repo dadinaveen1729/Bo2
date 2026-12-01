@@ -3644,6 +3644,23 @@ window.addEventListener("load",function(){
   // 2min) so a dropped save gets caught and retried quickly instead of sitting
   // unconfirmed for up to 2 minutes. No-ops (skips the reload) once fully synced.
   setInterval(function(){if(!document.hidden&&getSyncQueue().length>0)loadPkgs();},20000);
+
+  // DEEP LINK TO A TAB
+  // The daily health-check email links each agent to the tab that shows its
+  // work, so "Amazon Tracking Agent" has to land on Amazon and not on the
+  // Dashboard. Routed through showTab() on purpose: that keeps the per-tab
+  // loaders and the Scan tab's PIN gate working exactly as they do on a click.
+  // An unknown or missing hash is ignored, so the Dashboard default stands.
+  function openTabFromHash(){
+    var id=(location.hash||"").replace(/^#/,"").toLowerCase().replace(/[^a-z]/g,"");
+    if(!id) return;
+    if(!document.getElementById("tab-"+id)) return;
+    showTab(id);
+  }
+  openTabFromHash();
+  // Someone already on the page who clicks a second link in the same email
+  // should move tabs rather than sit there looking at the old one.
+  addEventListener("hashchange",openTabFromHash);
 });
 </script>
 <!-- SCROLL BUTTONS -->
