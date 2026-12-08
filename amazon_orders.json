@@ -1,5 +1,5 @@
 {
-"count": 10096,
+"count": 10135,
 "orders": {
 "SO780298": {
 "amount": "47.91",
@@ -50480,8 +50480,203 @@
 "amount": "29.91",
 "customer": "Aubry, Allison",
 "order_date": "12/7/2026"
+},
+"SO804854": {
+"amount": "174.00",
+"customer": "1056 Fort Lupton",
+"order_date": "12/7/2026"
+},
+"SO804866": {
+"amount": "37.94",
+"customer": "Bullock, Harold",
+"order_date": "12/7/2026"
+},
+"SO804867": {
+"amount": "31.94",
+"customer": "Yawger, William",
+"order_date": "12/7/2026"
+},
+"SO804868": {
+"amount": "37.94",
+"customer": "Lyden, John",
+"order_date": "12/7/2026"
+},
+"SO804869": {
+"amount": "29.91",
+"customer": "Jean, Jean",
+"order_date": "12/7/2026"
+},
+"SO804870": {
+"amount": "56.94",
+"customer": "Yee, Alan",
+"order_date": "12/7/2026"
+},
+"SO804871": {
+"amount": "37.94",
+"customer": "Cargill, David R",
+"order_date": "12/7/2026"
+},
+"SO804872": {
+"amount": "31.94",
+"customer": "Trupaino, Daniel R",
+"order_date": "12/7/2026"
+},
+"SO804873": {
+"amount": "44.99",
+"customer": "watts, shelton",
+"order_date": "12/7/2026"
+},
+"SO804874": {
+"amount": "29.91",
+"customer": "Cooley, Bill",
+"order_date": "12/7/2026"
+},
+"SO804875": {
+"amount": "29.91",
+"customer": "HAROLD, HAROLD",
+"order_date": "12/7/2026"
+},
+"SO804876": {
+"amount": "31.94",
+"customer": "Gutierrez, Gabriel",
+"order_date": "12/7/2026"
+},
+"SO804877": {
+"amount": "36.04",
+"customer": "carter, sandy",
+"order_date": "12/7/2026"
+},
+"SO804878": {
+"amount": "56.94",
+"customer": "ficca, joseph",
+"order_date": "12/7/2026"
+},
+"SO804879": {
+"amount": "56.94",
+"customer": "Manganiello, Gwen",
+"order_date": "12/8/2026"
+},
+"SO804880": {
+"amount": "37.94",
+"customer": "Willard, Robert B",
+"order_date": "12/8/2026"
+},
+"SO804881": {
+"amount": "31.94",
+"customer": "Gibbons, Diana",
+"order_date": "12/8/2026"
+},
+"SO804882": {
+"amount": "29.91",
+"customer": "Rankin, Harriet",
+"order_date": "12/8/2026"
+},
+"SO804883": {
+"amount": "37.94",
+"customer": "Katzenberger, Paul",
+"order_date": "12/8/2026"
+},
+"SO804884": {
+"amount": "37.94",
+"customer": "Consoer, Keith",
+"order_date": "12/8/2026"
+},
+"SO804885": {
+"amount": "31.94",
+"customer": "Whitaker, Evans P",
+"order_date": "12/8/2026"
+},
+"SO804886": {
+"amount": "28.44",
+"customer": "WP CONTRACTING INC. / John Fasano",
+"order_date": "12/8/2026"
+},
+"SO804887": {
+"amount": "158.88",
+"customer": "Michael, Michael",
+"order_date": "12/8/2026"
+},
+"SO804888": {
+"amount": "56.94",
+"customer": "Justice, Mark",
+"order_date": "12/8/2026"
+},
+"SO804889": {
+"amount": "37.94",
+"customer": "Ryan, Tecumseh",
+"order_date": "12/8/2026"
+},
+"SO804890": {
+"amount": "31.94",
+"customer": "Ouellette, Lisa M",
+"order_date": "12/8/2026"
+},
+"SO804891": {
+"amount": "34.99",
+"customer": "Harris, George",
+"order_date": "12/8/2026"
+},
+"SO804892": {
+"amount": "31.94",
+"customer": "Alvarez, Robert",
+"order_date": "12/8/2026"
+},
+"SO804893": {
+"amount": "37.94",
+"customer": "Matthews, Calvin",
+"order_date": "12/8/2026"
+},
+"SO804894": {
+"amount": "56.94",
+"customer": "Krueger, Rebecca",
+"order_date": "12/8/2026"
+},
+"SO804895": {
+"amount": "27.96",
+"customer": "Nilu Edu N2359410PON2359410",
+"order_date": "12/8/2026"
+},
+"SO804897": {
+"amount": "29.91",
+"customer": "Fultz, Mr. C",
+"order_date": "12/8/2026"
+},
+"SO804917": {
+"amount": "31.94",
+"customer": "Solomon, Nancy",
+"order_date": "12/8/2026"
+},
+"SO804918": {
+"amount": "31.94",
+"customer": "hernlund, Van",
+"order_date": "12/8/2026"
+},
+"SO804920": {
+"amount": "31.94",
+"customer": "witthoft, Sydney",
+"order_date": "12/8/2026"
+},
+"SO804921": {
+"amount": "31.94",
+"customer": "Pisani, Mark",
+"order_date": "12/8/2026"
+},
+"SO804923": {
+"amount": "37.94",
+"customer": "Alarcon-Poore, Ana T",
+"order_date": "12/8/2026"
+},
+"SO804924": {
+"amount": "31.94",
+"customer": "Palmer, Ray",
+"order_date": "12/8/2026"
+},
+"SO804925": {
+"amount": "34.99",
+"customer": "Jessica, Jessica",
+"order_date": "12/8/2026"
 }
 },
 "source": "NetSuite: Amazon Orders Pending Fulfillment",
-"updated": "2026-12-07T11:45:08"
+"updated": "2026-12-08T11:45:08"
 }
