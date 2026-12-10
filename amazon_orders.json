@@ -1,5 +1,5 @@
 {
-"count": 10167,
+"count": 10173,
 "orders": {
 "SO780298": {
 "amount": "47.91",
@@ -50835,8 +50835,38 @@
 "amount": "55.92",
 "customer": "Lee Wendt C/O UPS Store",
 "order_date": "12/9/2026"
+},
+"SO805306": {
+"amount": "37.94",
+"customer": "Kimberly, Kimberly",
+"order_date": "12/10/2026"
+},
+"SO805307": {
+"amount": "37.98",
+"customer": "Fitzpatrick, Virginia",
+"order_date": "12/10/2026"
+},
+"SO805308": {
+"amount": "37.94",
+"customer": "Amanda, Amanda",
+"order_date": "12/10/2026"
+},
+"SO805310": {
+"amount": "56.94",
+"customer": "SHOCK, DAVID",
+"order_date": "12/10/2026"
+},
+"SO805311": {
+"amount": "31.94",
+"customer": "tad, tad",
+"order_date": "12/10/2026"
+},
+"SO805313": {
+"amount": "50.20",
+"customer": "Fischer, Celine",
+"order_date": "12/10/2026"
 }
 },
 "source": "NetSuite: Amazon Orders Pending Fulfillment",
-"updated": "2026-12-09T11:46:24"
+"updated": "2026-12-10T11:45:11"
 }
