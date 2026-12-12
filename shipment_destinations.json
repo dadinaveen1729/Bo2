@@ -1,5 +1,5 @@
 {
-"count": 19909,
+"count": 19942,
 "destinations": {
 "0888217484": {
 "city": "Sparks",
@@ -102666,6 +102666,270 @@
 "via": "RF-SMART FedEx Home Delivery",
 "zip": "17764"
 },
+"386590757460": {
+"city": "LANCASTER",
+"name": "Robert Beine",
+"promised": "2026-12-21",
+"state": "KY",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "40444"
+},
+"386590827942": {
+"city": "CHERRY HILL",
+"name": "Ronald Kowalski",
+"promised": "2026-12-17",
+"state": "NJ",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "08003"
+},
+"386590935601": {
+"city": "LA CRESCENTA",
+"name": "Cristy Thom",
+"promised": "2026-12-23",
+"state": "CA",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "91214"
+},
+"386590993887": {
+"city": "NEW YORK",
+"name": "Daniel Gross",
+"promised": "2026-12-17",
+"state": "NY",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "10128"
+},
+"386591102394": {
+"city": "POWELL",
+"name": "Melita Brown",
+"promised": "2026-12-23",
+"state": "WY",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "82435"
+},
+"386591238192": {
+"city": "RENO",
+"name": "Shawn McMurtry",
+"promised": "2026-12-23",
+"state": "NV",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "89509"
+},
+"386591285213": {
+"city": "ARMADA",
+"name": "Robert Gibbs",
+"promised": "2026-12-21",
+"state": "MI",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "48005"
+},
+"386593122594": {
+"city": "Waller",
+"name": "Pam Williams",
+"promised": "2026-12-21",
+"state": "TX",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "77484"
+},
+"386593198533": {
+"city": "CAMP HILL",
+"name": "Enid Lacomba",
+"promised": "2026-12-18",
+"state": "PA",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "17011"
+},
+"386593326621": {
+"city": "NAMPA",
+"name": "Donia Jefferies",
+"promised": "2026-12-23",
+"state": "ID",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "83686"
+},
+"386593427436": {
+"city": "BLOOMFIELD",
+"name": "Jim Stufflebeam",
+"promised": "2026-12-22",
+"state": "IA",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "52537"
+},
+"386593484421": {
+"city": "WORCESTER",
+"name": "Ella Griswold",
+"promised": "2026-12-17",
+"state": "MA",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "01605"
+},
+"386593547213": {
+"city": "TRUMBULL",
+"name": "Lisa Feather",
+"promised": "2026-12-17",
+"state": "CT",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "06611"
+},
+"386593628449": {
+"city": "BRANCHBURG",
+"name": "Paulette C. Tartaglia",
+"promised": "2026-12-17",
+"state": "NJ",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "08876"
+},
+"386593688801": {
+"city": "CHARLOTTE",
+"name": "Bebette Ryan",
+"promised": "2026-12-21",
+"state": "NC",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "28277"
+},
+"386593888586": {
+"city": "Kuna",
+"name": "Donald DeFOREST",
+"promised": "2026-12-23",
+"state": "ID",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "83634"
+},
+"386594069894": {
+"city": "NEW LONDON",
+"name": "SUSAN DELAMARTER",
+"promised": "2026-12-21",
+"state": "NC",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "28127"
+},
+"386594185632": {
+"city": "GAINESVILLE",
+"name": "Heather Weaver",
+"promised": "2026-12-21",
+"state": "FL",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "32605"
+},
+"386594249795": {
+"city": "LAGO VISTA",
+"name": "pennie hoke",
+"promised": "2026-12-21",
+"state": "TX",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "78645"
+},
+"386594396234": {
+"city": "LEESBURG",
+"name": "Christopher John Kazaka",
+"promised": "2026-12-18",
+"state": "VA",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "20176"
+},
+"386594468421": {
+"city": "TOANO",
+"name": "Joel E Easter",
+"promised": "2026-12-18",
+"state": "VA",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "23168"
+},
+"386594703010": {
+"city": "VIROQUA",
+"name": "JOYCE E CAMPBELL",
+"promised": "2026-12-22",
+"state": "WI",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "54665"
+},
+"386594844090": {
+"city": "MCKINNEY",
+"name": "Megan Rodriguez",
+"promised": "2026-12-21",
+"state": "TX",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "75072"
+},
+"386594947596": {
+"city": "NINEVEH",
+"name": "terri dearth",
+"promised": "2026-12-21",
+"state": "IN",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "46164"
+},
+"386595646392": {
+"city": "VICTORIA",
+"name": "Steve Solis",
+"promised": "2026-12-21",
+"state": "TX",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "77904"
+},
+"386595808088": {
+"city": "NOVATO",
+"name": "Charles E. McCabe",
+"promised": "2026-12-23",
+"state": "CA",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "94945"
+},
+"386596003404": {
+"city": "NEW YORK",
+"name": "Emily Mueller",
+"promised": "2026-12-16",
+"state": "NY",
+"via": "RF-SMART FedEx Ground",
+"zip": "10019"
+},
+"386596003415": {
+"city": "NEW YORK",
+"name": "Emily Mueller",
+"promised": "2026-12-16",
+"state": "NY",
+"via": "RF-SMART FedEx Ground",
+"zip": "10019"
+},
+"386596003426": {
+"city": "NEW YORK",
+"name": "Emily Mueller",
+"promised": "2026-12-16",
+"state": "NY",
+"via": "RF-SMART FedEx Ground",
+"zip": "10019"
+},
+"386596003437": {
+"city": "NEW YORK",
+"name": "Emily Mueller",
+"promised": "2026-12-16",
+"state": "NY",
+"via": "RF-SMART FedEx Ground",
+"zip": "10019"
+},
+"386596003448": {
+"city": "NEW YORK",
+"name": "Emily Mueller",
+"promised": "2026-12-16",
+"state": "NY",
+"via": "RF-SMART FedEx Ground",
+"zip": "10019"
+},
+"386596003459": {
+"city": "NEW YORK",
+"name": "Emily Mueller",
+"promised": "2026-12-16",
+"state": "NY",
+"via": "RF-SMART FedEx Ground",
+"zip": "10019"
+},
+"386596102282": {
+"city": "BLOOMINGDALE",
+"name": "Mary M. Assante",
+"promised": "2026-12-17",
+"state": "NJ",
+"via": "RF-SMART FedEx Home Delivery",
+"zip": "07403"
+},
 "5539993406": {
 "city": "Aspen",
 "name": "Carl's Pharmacy",
@@ -146826,5 +147090,5 @@
 "zip": "06810"
 }
 },
-"updated": "2026-12-11T11:45:15"
+"updated": "2026-12-12T02:55:05"
 }
