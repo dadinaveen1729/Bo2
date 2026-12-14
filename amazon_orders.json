@@ -1,5 +1,5 @@
 {
-"count": 10207,
+"count": 10351,
 "orders": {
 "SO780298": {
 "amount": "47.91",
@@ -51035,8 +51035,728 @@
 "amount": "56.94",
 "customer": "hoke, pennie",
 "order_date": "12/11/2026"
+},
+"SO805945": {
+"amount": "31.88",
+"customer": "Mantos, Paula",
+"order_date": "12/12/2026"
+},
+"SO805946": {
+"amount": "31.94",
+"customer": "Toscano, Anna",
+"order_date": "12/12/2026"
+},
+"SO805947": {
+"amount": "28.44",
+"customer": "Naten IncPONC3433345",
+"order_date": "12/12/2026"
+},
+"SO805948": {
+"amount": "37.94",
+"customer": "Kidd, Robert",
+"order_date": "12/12/2026"
+},
+"SO805949": {
+"amount": "31.94",
+"customer": "Hayworth, Cynthia",
+"order_date": "12/12/2026"
+},
+"SO805951": {
+"amount": "31.94",
+"customer": "B",
+"order_date": "12/12/2026"
+},
+"SO805952": {
+"amount": "37.94",
+"customer": "beckystubbs, beckystubbs",
+"order_date": "12/12/2026"
+},
+"SO805953": {
+"amount": "31.94",
+"customer": "Jenkins, Susan C",
+"order_date": "12/12/2026"
+},
+"SO805954": {
+"amount": "37.94",
+"customer": "Fest, Fred",
+"order_date": "12/12/2026"
+},
+"SO805955": {
+"amount": "37.94",
+"customer": "Vaughn, Frank",
+"order_date": "12/12/2026"
+},
+"SO805956": {
+"amount": "37.94",
+"customer": "Anderson, Sharon",
+"order_date": "12/12/2026"
+},
+"SO805957": {
+"amount": "29.91",
+"customer": "choate, john",
+"order_date": "12/12/2026"
+},
+"SO805958": {
+"amount": "31.94",
+"customer": "Dulabahn, Tim",
+"order_date": "12/12/2026"
+},
+"SO805959": {
+"amount": "29.91",
+"customer": "Vines, Shelby",
+"order_date": "12/12/2026"
+},
+"SO805960": {
+"amount": "37.94",
+"customer": "Cook, Jeannine",
+"order_date": "12/12/2026"
+},
+"SO805961": {
+"amount": "37.94",
+"customer": "Ross, Marcia",
+"order_date": "12/12/2026"
+},
+"SO805962": {
+"amount": "37.94",
+"customer": "Hlavin, Michael",
+"order_date": "12/12/2026"
+},
+"SO805963": {
+"amount": "31.94",
+"customer": "Crocker, Marcelyn",
+"order_date": "12/12/2026"
+},
+"SO805964": {
+"amount": "36.04",
+"customer": "owens, Jennifer",
+"order_date": "12/12/2026"
+},
+"SO805965": {
+"amount": "31.94",
+"customer": "Pazderny, Leonard",
+"order_date": "12/12/2026"
+},
+"SO805966": {
+"amount": "29.91",
+"customer": "Bayer, Pamela",
+"order_date": "12/12/2026"
+},
+"SO805967": {
+"amount": "37.94",
+"customer": "Bielefeldt, John",
+"order_date": "12/12/2026"
+},
+"SO805968": {
+"amount": "31.94",
+"customer": "david, Pam",
+"order_date": "12/12/2026"
+},
+"SO805969": {
+"amount": "31.94",
+"customer": "hickman, jim",
+"order_date": "12/12/2026"
+},
+"SO805970": {
+"amount": "31.94",
+"customer": "MCGEE, MARK",
+"order_date": "12/12/2026"
+},
+"SO805971": {
+"amount": "44.99",
+"customer": "Tubb, Melanie",
+"order_date": "12/12/2026"
+},
+"SO805972": {
+"amount": "31.94",
+"customer": "Brynjegard, Shira",
+"order_date": "12/12/2026"
+},
+"SO805973": {
+"amount": "89.73",
+"customer": "EL-SROUGY, RADWA",
+"order_date": "12/12/2026"
+},
+"SO805974": {
+"amount": "63.88",
+"customer": "Sue, Sue",
+"order_date": "12/12/2026"
+},
+"SO805975": {
+"amount": "31.94",
+"customer": "Dylan, Dylan",
+"order_date": "12/12/2026"
+},
+"SO806003": {
+"amount": "37.94",
+"customer": "Rogers, Judie",
+"order_date": "12/12/2026"
+},
+"SO806088": {
+"amount": "56.94",
+"customer": "Philippon, Carl",
+"order_date": "12/13/2026"
+},
+"SO806090": {
+"amount": "29.91",
+"customer": "Muro, Conrad R",
+"order_date": "12/13/2026"
+},
+"SO806091": {
+"amount": "31.94",
+"customer": "Leonard, Leslie",
+"order_date": "12/13/2026"
+},
+"SO806092": {
+"amount": "31.88",
+"customer": "jones, Brittani",
+"order_date": "12/13/2026"
+},
+"SO806093": {
+"amount": "87.00",
+"customer": "garcia, oz",
+"order_date": "12/13/2026"
+},
+"SO806094": {
+"amount": "31.94",
+"customer": "COLEMAN, RONALD",
+"order_date": "12/13/2026"
+},
+"SO806095": {
+"amount": "56.94",
+"customer": "Al Tadeo",
+"order_date": "12/13/2026"
+},
+"SO806096": {
+"amount": "44.99",
+"customer": "Burns, Tammy",
+"order_date": "12/13/2026"
+},
+"SO806097": {
+"amount": "44.99",
+"customer": "Fluke, Matthew S",
+"order_date": "12/13/2026"
+},
+"SO806098": {
+"amount": "31.94",
+"customer": "Stickel, Sandra",
+"order_date": "12/13/2026"
+},
+"SO806099": {
+"amount": "31.94",
+"customer": "Sederholm, Robert",
+"order_date": "12/13/2026"
+},
+"SO806102": {
+"amount": "34.99",
+"customer": "Gibson, Edward",
+"order_date": "12/13/2026"
+},
+"SO806103": {
+"amount": "31.94",
+"customer": "w, ash",
+"order_date": "12/13/2026"
+},
+"SO806104": {
+"amount": "31.94",
+"customer": "reynolds, dianne",
+"order_date": "12/13/2026"
+},
+"SO806105": {
+"amount": "31.94",
+"customer": "franklin, amanda",
+"order_date": "12/13/2026"
+},
+"SO806106": {
+"amount": "29.91",
+"customer": "Nogle, Richard E",
+"order_date": "12/13/2026"
+},
+"SO806107": {
+"amount": "56.94",
+"customer": "Mydosh, Leo",
+"order_date": "12/13/2026"
+},
+"SO806108": {
+"amount": "31.94",
+"customer": "Jim, Jim",
+"order_date": "12/13/2026"
+},
+"SO806109": {
+"amount": "27.96",
+"customer": "Sage, Edward",
+"order_date": "12/13/2026"
+},
+"SO806110": {
+"amount": "63.88",
+"customer": "Miraglia, Lori",
+"order_date": "12/13/2026"
+},
+"SO806111": {
+"amount": "31.94",
+"customer": "mccormick, Dayna",
+"order_date": "12/13/2026"
+},
+"SO806112": {
+"amount": "29.91",
+"customer": "Kenzie, Kenzie",
+"order_date": "12/13/2026"
+},
+"SO806113": {
+"amount": "31.94",
+"customer": "rmartins, rmartins",
+"order_date": "12/13/2026"
+},
+"SO806114": {
+"amount": "29.91",
+"customer": "Selian, Robert",
+"order_date": "12/13/2026"
+},
+"SO806115": {
+"amount": "23.91",
+"customer": "Green, Lauren",
+"order_date": "12/13/2026"
+},
+"SO806116": {
+"amount": "31.94",
+"customer": "Helen, Helen",
+"order_date": "12/13/2026"
+},
+"SO806117": {
+"amount": "31.94",
+"customer": "Valentine, Andrew",
+"order_date": "12/13/2026"
+},
+"SO806118": {
+"amount": "56.94",
+"customer": "Davis, Melanie",
+"order_date": "12/13/2026"
+},
+"SO806119": {
+"amount": "56.94",
+"customer": "Balog, Joanne",
+"order_date": "12/13/2026"
+},
+"SO806120": {
+"amount": "29.91",
+"customer": "herston, sam",
+"order_date": "12/13/2026"
+},
+"SO806121": {
+"amount": "31.94",
+"customer": "Kotulak, Erik",
+"order_date": "12/13/2026"
+},
+"SO806122": {
+"amount": "31.94",
+"customer": "Webster, Richard",
+"order_date": "12/13/2026"
+},
+"SO806123": {
+"amount": "31.94",
+"customer": "tim, tim",
+"order_date": "12/13/2026"
+},
+"SO806124": {
+"amount": "29.91",
+"customer": "Stonehocker, Steven",
+"order_date": "12/13/2026"
+},
+"SO806125": {
+"amount": "29.91",
+"customer": "Virginia, Virginia",
+"order_date": "12/13/2026"
+},
+"SO806126": {
+"amount": "34.99",
+"customer": "Bussell, Susan",
+"order_date": "12/13/2026"
+},
+"SO806127": {
+"amount": "37.94",
+"customer": "Kendall, Conrad",
+"order_date": "12/13/2026"
+},
+"SO806128": {
+"amount": "31.94",
+"customer": "ricca, frank",
+"order_date": "12/13/2026"
+},
+"SO806129": {
+"amount": "31.94",
+"customer": "Novotny, Kelly",
+"order_date": "12/13/2026"
+},
+"SO806130": {
+"amount": "31.94",
+"customer": "Marcia, Marcia",
+"order_date": "12/13/2026"
+},
+"SO806131": {
+"amount": "31.94",
+"customer": "jason.hayes.md, jason.hayes.md",
+"order_date": "12/13/2026"
+},
+"SO806132": {
+"amount": "37.94",
+"customer": "mason, kevin",
+"order_date": "12/13/2026"
+},
+"SO806133": {
+"amount": "47.96",
+"customer": "Kapner, Edward D",
+"order_date": "12/13/2026"
+},
+"SO806134": {
+"amount": "31.94",
+"customer": "sexton, jennifer",
+"order_date": "12/13/2026"
+},
+"SO806135": {
+"amount": "37.94",
+"customer": "MG, MG",
+"order_date": "12/13/2026"
+},
+"SO806136": {
+"amount": "37.94",
+"customer": "Melton, Larry",
+"order_date": "12/13/2026"
+},
+"SO806137": {
+"amount": "31.94",
+"customer": "Chiswell, Charlotte",
+"order_date": "12/13/2026"
+},
+"SO806138": {
+"amount": "31.88",
+"customer": "McAuley, Natale",
+"order_date": "12/13/2026"
+},
+"SO806139": {
+"amount": "44.99",
+"customer": "Pulliam, Ronald L",
+"order_date": "12/13/2026"
+},
+"SO806140": {
+"amount": "29.91",
+"customer": "Hartmann, Richard C",
+"order_date": "12/13/2026"
+},
+"SO806141": {
+"amount": "31.94",
+"customer": "Silveria, William",
+"order_date": "12/13/2026"
+},
+"SO806142": {
+"amount": "37.94",
+"customer": "Samuels, Aubrey",
+"order_date": "12/13/2026"
+},
+"SO806143": {
+"amount": "56.94",
+"customer": "miller, victoria",
+"order_date": "12/13/2026"
+},
+"SO806144": {
+"amount": "29.91",
+"customer": "Regina, Regina",
+"order_date": "12/13/2026"
+},
+"SO806145": {
+"amount": "31.94",
+"customer": "TERRY L. TALBERT",
+"order_date": "12/13/2026"
+},
+"SO806146": {
+"amount": "31.94",
+"customer": "Snyder, Jason",
+"order_date": "12/13/2026"
+},
+"SO806147": {
+"amount": "37.94",
+"customer": "Cancelliere, Richard",
+"order_date": "12/13/2026"
+},
+"SO806148": {
+"amount": "31.94",
+"customer": "James Miller",
+"order_date": "12/13/2026"
+},
+"SO806149": {
+"amount": "63.88",
+"customer": "Torres, Veronica",
+"order_date": "12/13/2026"
+},
+"SO806150": {
+"amount": "31.94",
+"customer": "alae, alae",
+"order_date": "12/13/2026"
+},
+"SO806151": {
+"amount": "47.91",
+"customer": "Schlumpberger, Pam",
+"order_date": "12/13/2026"
+},
+"SO806152": {
+"amount": "37.94",
+"customer": "Ferguson, Edwinna",
+"order_date": "12/11/2026"
+},
+"SO806153": {
+"amount": "34.99",
+"customer": "wagoner, theresa",
+"order_date": "12/13/2026"
+},
+"SO806154": {
+"amount": "56.94",
+"customer": "carnes, karen",
+"order_date": "12/13/2026"
+},
+"SO806155": {
+"amount": "37.94",
+"customer": "kenneth, kenneth",
+"order_date": "12/13/2026"
+},
+"SO806156": {
+"amount": "29.91",
+"customer": "Sklar, Jeff",
+"order_date": "12/13/2026"
+},
+"SO806157": {
+"amount": "44.99",
+"customer": "daley, michael",
+"order_date": "12/13/2026"
+},
+"SO806158": {
+"amount": "56.94",
+"customer": "David, David",
+"order_date": "12/13/2026"
+},
+"SO806159": {
+"amount": "29.91",
+"customer": "Lemieux, James",
+"order_date": "12/13/2026"
+},
+"SO806160": {
+"amount": "31.94",
+"customer": "Rick, Rick",
+"order_date": "12/13/2026"
+},
+"SO806161": {
+"amount": "31.94",
+"customer": "fetch, dennis",
+"order_date": "12/13/2026"
+},
+"SO806162": {
+"amount": "31.94",
+"customer": "Adnan, Adnan",
+"order_date": "12/13/2026"
+},
+"SO806163": {
+"amount": "56.94",
+"customer": "Kabaria, Niranjan P",
+"order_date": "12/13/2026"
+},
+"SO806164": {
+"amount": "23.91",
+"customer": "Reverri, Kevin M",
+"order_date": "12/13/2026"
+},
+"SO806165": {
+"amount": "31.94",
+"customer": "Suzanne, Suzanne",
+"order_date": "12/13/2026"
+},
+"SO806166": {
+"amount": "37.94",
+"customer": "Jr, Jackson E",
+"order_date": "12/13/2026"
+},
+"SO806167": {
+"amount": "34.99",
+"customer": "Ferguson, Craig M",
+"order_date": "12/13/2026"
+},
+"SO806168": {
+"amount": "56.94",
+"customer": "Dayton, Harry",
+"order_date": "12/13/2026"
+},
+"SO806169": {
+"amount": "31.94",
+"customer": "Hall, Billy",
+"order_date": "12/13/2026"
+},
+"SO806170": {
+"amount": "31.94",
+"customer": "Padmonkar, Riya",
+"order_date": "12/13/2026"
+},
+"SO806171": {
+"amount": "47.91",
+"customer": "Radleigh, Mark",
+"order_date": "12/13/2026"
+},
+"SO806172": {
+"amount": "31.94",
+"customer": "Balakrishnan, Madhuker",
+"order_date": "12/13/2026"
+},
+"SO806173": {
+"amount": "31.94",
+"customer": "Findley, Carrie",
+"order_date": "12/13/2026"
+},
+"SO806174": {
+"amount": "23.91",
+"customer": "muir, stewart",
+"order_date": "12/13/2026"
+},
+"SO806175": {
+"amount": "29.91",
+"customer": "Knight, Bonnie",
+"order_date": "12/13/2026"
+},
+"SO806176": {
+"amount": "61.85",
+"customer": "bhatta, nimesh",
+"order_date": "12/13/2026"
+},
+"SO806177": {
+"amount": "113.82",
+"customer": "Chris, Chris",
+"order_date": "12/14/2026"
+},
+"SO806178": {
+"amount": "37.94",
+"customer": "Socransky, Steve",
+"order_date": "12/14/2026"
+},
+"SO806179": {
+"amount": "31.94",
+"customer": "Beverly, Beverly",
+"order_date": "12/14/2026"
+},
+"SO806180": {
+"amount": "37.94",
+"customer": "Jr., Eugene H",
+"order_date": "12/14/2026"
+},
+"SO806181": {
+"amount": "37.94",
+"customer": "Padilla, Paula",
+"order_date": "12/14/2026"
+},
+"SO806182": {
+"amount": "31.94",
+"customer": "Grundy, Phil",
+"order_date": "12/14/2026"
+},
+"SO806183": {
+"amount": "34.99",
+"customer": "Marcum, Joan",
+"order_date": "12/14/2026"
+},
+"SO806184": {
+"amount": "29.91",
+"customer": "Nam, Michelle S",
+"order_date": "12/14/2026"
+},
+"SO806185": {
+"amount": "31.94",
+"customer": "Kuhn, Barry L",
+"order_date": "12/14/2026"
+},
+"SO806186": {
+"amount": "29.91",
+"customer": "2A.Klamp International - Optima Global (DXB)Beauty",
+"order_date": "12/14/2026"
+},
+"SO806187": {
+"amount": "37.94",
+"customer": "Permann, Sandra",
+"order_date": "12/14/2026"
+},
+"SO806188": {
+"amount": "37.94",
+"customer": "Navarro, Alicia",
+"order_date": "12/14/2026"
+},
+"SO806189": {
+"amount": "31.94",
+"customer": "Barrington, Willis",
+"order_date": "12/14/2026"
+},
+"SO806190": {
+"amount": "29.91",
+"customer": "voorhis, courtney v",
+"order_date": "12/14/2026"
+},
+"SO806191": {
+"amount": "31.94",
+"customer": "Hunter, Diane L",
+"order_date": "12/14/2026"
+},
+"SO806192": {
+"amount": "37.94",
+"customer": "Kinsley, Jody",
+"order_date": "12/14/2026"
+},
+"SO806205": {
+"amount": "37.94",
+"customer": "Byrom, Matthew",
+"order_date": "12/14/2026"
+},
+"SO806206": {
+"amount": "37.94",
+"customer": "David, David",
+"order_date": "12/14/2026"
+},
+"SO806227": {
+"amount": "113.82",
+"customer": "rothenberger, mike",
+"order_date": "12/14/2026"
+},
+"SO806228": {
+"amount": "31.94",
+"customer": "evans, thomas",
+"order_date": "12/14/2026"
+},
+"SO806339": {
+"amount": "31.94",
+"customer": "Lambros, David",
+"order_date": "12/14/2026"
+},
+"SO806340": {
+"amount": "37.94",
+"customer": "Archer, Steven",
+"order_date": "12/14/2026"
+},
+"SO806341": {
+"amount": "31.94",
+"customer": "Wyville, Randall",
+"order_date": "12/14/2026"
+},
+"SO806348": {
+"amount": "31.94",
+"customer": "potter, kevin",
+"order_date": "12/14/2026"
+},
+"SO806356": {
+"amount": "31.94",
+"customer": "Gardner, Randy",
+"order_date": "12/14/2026"
+},
+"SO806357": {
+"amount": "31.94",
+"customer": "Haley, Marie",
+"order_date": "12/14/2026"
+},
+"SO806358": {
+"amount": "37.94",
+"customer": "Bueche, Jill",
+"order_date": "12/14/2026"
 }
 },
 "source": "NetSuite: Amazon Orders Pending Fulfillment",
-"updated": "2026-12-12T02:54:56"
+"updated": "2026-12-14T11:45:23"
 }
