@@ -1,9 +1,9 @@
 {
- "ageDays": 50,
+ "ageDays": 51,
  "checked_on": "2026-10-27",
  "on_time_units": 1556,
  "otdr_pct": 97.55,
- "publishedAt": "2026-12-16T11:45:46",
+ "publishedAt": "2026-12-17T09:07:35",
  "total_units": 1595,
  "windowBasis": "promised delivery date",
  "windowSettled": true,
