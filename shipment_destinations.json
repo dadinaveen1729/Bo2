@@ -1,5 +1,5 @@
 {
-"count": 22219,
+"count": 22389,
 "destinations": {
 "0888217484": {
 "city": "Sparks",
@@ -65,6 +65,13 @@
 "state": "TX",
 "via": "Estes Express",
 "zip": "78219"
+},
+"0888223176": {
+"city": "APPLE VALLEY",
+"name": "WAL-MART DC 7033A-ASM DIS",
+"state": "CA",
+"via": "Estes Express",
+"zip": "92307"
 },
 "1Z2016270300151305": {
 "city": "Taos Ski Valley",
@@ -2015,6 +2022,14 @@
 "via": "RF-SMART UPS Ground",
 "zip": "58701"
 },
+"1Z2016270323218272": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
+},
 "1Z2016270323302484": {
 "city": "Columbus",
 "name": "Cardinal Health",
@@ -2528,6 +2543,14 @@
 "via": "RF-SMART UPS Ground",
 "zip": "65559"
 },
+"1Z2016270329204445": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
+},
 "1Z2016270329207086": {
 "city": "SAINT JAMES",
 "name": "WAL-MART DC 6069A-ASM DIS",
@@ -2580,6 +2603,14 @@
 "state": "MI",
 "via": "RF-SMART UPS Ground",
 "zip": "48375"
+},
+"1Z2016270329967603": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
 },
 "1Z2016270330029025": {
 "city": "Woonsocket",
@@ -2711,6 +2742,22 @@
 "state": "PA",
 "via": "RF-SMART UPS Ground",
 "zip": "15501"
+},
+"1Z2016270331617263": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
+},
+"1Z2016270331737222": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
 },
 "1Z2016270332115535": {
 "city": "Columbus",
@@ -2940,6 +2987,14 @@
 "via": "RF-SMART UPS Ground",
 "zip": "65559"
 },
+"1Z2016270335718218": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
+},
 "1Z2016270335783184": {
 "city": "SAINT JAMES",
 "name": "WAL-MART DC 6069A-ASM DIS",
@@ -2960,6 +3015,14 @@
 "state": "TN",
 "via": "RF-SMART UPS Ground",
 "zip": "37922"
+},
+"1Z2016270336120638": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
 },
 "1Z2016270336171271": {
 "city": "Novi",
@@ -3043,6 +3106,14 @@
 "state": "MI",
 "via": "RF-SMART UPS Ground",
 "zip": "48375"
+},
+"1Z2016270337029398": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
 },
 "1Z2016270337100676": {
 "city": "Knoxville",
@@ -3285,6 +3356,14 @@
 "via": "RF-SMART UPS Ground",
 "zip": "02895"
 },
+"1Z2016270339164658": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
+},
 "1Z2016270339171766": {
 "city": "Knoxville",
 "name": "CVS Store # T101",
@@ -3292,6 +3371,14 @@
 "state": "TN",
 "via": "RF-SMART UPS Ground",
 "zip": "37922"
+},
+"1Z2016270339263685": {
+"city": "Denver",
+"name": "Vistar Rocky Mountain",
+"promised": "2026-12-22",
+"state": "CO",
+"via": "RF-SMART UPS Ground",
+"zip": "80229"
 },
 "1Z2016270339348969": {
 "city": "Woonsocket",
@@ -3480,6 +3567,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "79838"
 },
+"1Z201627YW00322766": {
+"city": "Lancaster",
+"name": "Arturo Hernandez",
+"state": "CA",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "93535"
+},
 "1Z201627YW00323685": {
 "city": "Sky Valley",
 "name": "Franklin Orr",
@@ -3620,6 +3714,13 @@
 "state": "MO",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "63379"
+},
+"1Z201627YW00684376": {
+"city": "Clinton",
+"name": "Michael Diemer",
+"state": "AR",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "72031"
 },
 "1Z201627YW00758082": {
 "city": "Palo Pinto",
@@ -4303,6 +4404,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "76248"
 },
+"1Z201627YW03159750": {
+"city": "Seymour",
+"name": "Jane Raney",
+"state": "TN",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "37865"
+},
 "1Z201627YW03165216": {
 "city": "Milan",
 "name": "Salvatore Calabrese",
@@ -4796,6 +4904,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "67740"
 },
+"1Z201627YW05147394": {
+"city": "Windsor",
+"name": "Carl Zimmerman",
+"state": "SC",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "29856"
+},
 "1Z201627YW05179216": {
 "city": "Midland",
 "name": "Manuel Gonzales",
@@ -5048,6 +5163,13 @@
 "state": "PA",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "18302"
+},
+"1Z201627YW06045537": {
+"city": "Clarion",
+"name": "Kalene Pohlman",
+"state": "IA",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "50525"
 },
 "1Z201627YW06048294": {
 "city": "Prineville",
@@ -6375,6 +6497,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "91024"
 },
+"1Z201627YW10759348": {
+"city": "Great Falls",
+"name": "Randy Linssen",
+"state": "MT",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "59405"
+},
 "1Z201627YW10778443": {
 "city": "Monmouth",
 "name": "Carey Yliniemi",
@@ -7168,6 +7297,13 @@
 "state": "SC",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "29697"
+},
+"1Z201627YW13640586": {
+"city": "Bay St. Louis",
+"name": "WALLACE SEAL",
+"state": "MS",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "39520"
 },
 "1Z201627YW13669887": {
 "city": "Beaverton",
@@ -8594,6 +8730,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "97365"
 },
+"1Z201627YW19320803": {
+"city": "Willow Spring",
+"name": "Sherrill Reyes",
+"state": "NC",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "27592"
+},
 "1Z201627YW19325791": {
 "city": "Casar",
 "name": "Terry Stefanick",
@@ -8698,6 +8841,13 @@
 "state": "MO",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "63379"
+},
+"1Z201627YW19702329": {
+"city": "Justin",
+"name": "Eric Scruggs",
+"state": "TX",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "76247"
 },
 "1Z201627YW19735311": {
 "city": "Jackson",
@@ -8958,6 +9108,13 @@
 "state": "WA",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "99223"
+},
+"1Z201627YW20615804": {
+"city": "Burlington",
+"name": "Tristen Durkin",
+"state": "CT",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "06013"
 },
 "1Z201627YW20635784": {
 "city": "HEREFORD",
@@ -9256,6 +9413,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "85338"
 },
+"1Z201627YW22079784": {
+"city": "Waterloo",
+"name": "Scott Stephens",
+"state": "SC",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "29384"
+},
 "1Z201627YW22167303": {
 "city": "New Ipswich",
 "name": "John Messe",
@@ -9367,6 +9531,20 @@
 "state": "MI",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "49445"
+},
+"1Z201627YW22487584": {
+"city": "Pine",
+"name": "Janet Dodge",
+"state": "AZ",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "85544"
+},
+"1Z201627YW22488752": {
+"city": "Carver",
+"name": "Dave Cobb",
+"state": "MA",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "02330"
 },
 "1Z201627YW22621197": {
 "city": "Rozet",
@@ -9916,6 +10094,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "20744"
 },
+"1Z201627YW24321427": {
+"city": "Litchfield",
+"name": "Brent Wilson",
+"state": "NE",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "68852"
+},
 "1Z201627YW24359843": {
 "city": "Manasquan",
 "name": "DAVID C MILLER",
@@ -10266,6 +10451,13 @@
 "state": "TX",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "78640"
+},
+"1Z201627YW25752835": {
+"city": "Burlington",
+"name": "Judy Corl-Lorono",
+"state": "WI",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "53105"
 },
 "1Z201627YW25862930": {
 "city": "Sn Bernrdno",
@@ -11571,6 +11763,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "32664"
 },
+"1Z201627YW31574418": {
+"city": "Labelle",
+"name": "Laura Granims",
+"state": "FL",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "33935"
+},
 "1Z201627YW31595477": {
 "city": "Santa Fe",
 "name": "Rena Paradis",
@@ -12171,6 +12370,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "53086"
 },
+"1Z201627YW33916732": {
+"city": "Boscobel",
+"name": "Kenneth McDevitt",
+"state": "WI",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "53805"
+},
 "1Z201627YW33937862": {
 "city": "Cody",
 "name": "Tev Kelley",
@@ -12480,6 +12686,13 @@
 "state": "NV",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "89436"
+},
+"1Z201627YW35289498": {
+"city": "Elko",
+"name": "Rod Moore",
+"state": "NV",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "89801"
 },
 "1Z201627YW35359742": {
 "city": "Tiffin",
@@ -12955,6 +13168,13 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "27549"
 },
+"1Z201627YW37189593": {
+"city": "Litchfield",
+"name": "Brent Wilson",
+"state": "NE",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "68852"
+},
 "1Z201627YW37195513": {
 "city": "Lagrangeville",
 "name": "Kenneth Forte",
@@ -12975,6 +13195,13 @@
 "state": "AL",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "35446"
+},
+"1Z201627YW37284542": {
+"city": "Lugoff",
+"name": "Jeffrey Alcorn",
+"state": "SC",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "29078"
 },
 "1Z201627YW37316285": {
 "city": "Madison",
@@ -13011,12 +13238,26 @@
 "via": "RF-SMART UPS Ground Saver",
 "zip": "92220"
 },
+"1Z201627YW37510378": {
+"city": "Livingston",
+"name": "Brigid Ehly",
+"state": "MT",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "59047"
+},
 "1Z201627YW37533380": {
 "city": "Greene",
 "name": "Peter Craig",
 "state": "ME",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "04236"
+},
+"1Z201627YW37545368": {
+"city": "Albuquerque",
+"name": "Pamela Gulder",
+"state": "NM",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "87111"
 },
 "1Z201627YW37552529": {
 "city": "East Freedom",
@@ -13186,6 +13427,13 @@
 "state": "FL",
 "via": "RF-SMART UPS Ground Saver",
 "zip": "32566"
+},
+"1Z201627YW38226317": {
+"city": "Las Vegas",
+"name": "Wayne Cleveland",
+"state": "NV",
+"via": "RF-SMART UPS Ground Saver",
+"zip": "89147"
 },
 "1Z201627YW38268255": {
 "city": "Eveleth",
@@ -13804,6 +14052,13 @@
 "state": "WA",
 "via": "RF-SMART UPS Ground",
 "zip": "99301"
+},
+"1Z29706W0390041907": {
+"city": "Perris",
+"name": "Home Depot 6007",
+"state": "CA",
+"via": "UPS\u00ae Ground",
+"zip": "92571"
 },
 "1Z29706W0390042059": {
 "city": "MASHPEE",
@@ -15366,6 +15621,13 @@
 "state": "NJ",
 "via": "RF-SMART UPS Ground",
 "zip": "08520"
+},
+"1Z29706W0390494348": {
+"city": "Perris",
+"name": "Home Depot 6007",
+"state": "CA",
+"via": "UPS\u00ae Ground",
+"zip": "92571"
 },
 "1Z29706W0390495365": {
 "city": "WALLA WALLA",
@@ -17347,6 +17609,13 @@
 "state": "FL",
 "via": "RF-SMART UPS Ground",
 "zip": "32751"
+},
+"1Z29706W0391148514": {
+"city": "Perris",
+"name": "Home Depot 6007",
+"state": "CA",
+"via": "UPS\u00ae Ground",
+"zip": "92571"
 },
 "1Z29706W0391151135": {
 "city": "CRESTWOOD",
@@ -20725,6 +20994,13 @@
 "state": "NV",
 "via": "RF-SMART UPS Ground",
 "zip": "89146"
+},
+"1Z29706W0392241689": {
+"city": "Locust Grove",
+"name": "Home Depot 6777",
+"state": "GA",
+"via": "UPS\u00ae Ground",
+"zip": "30248"
 },
 "1Z29706W0392245416": {
 "city": "Cornelius",
@@ -24257,6 +24533,13 @@
 "state": "OR",
 "via": "RF-SMART UPS Ground",
 "zip": "97027"
+},
+"1Z29706W0393274731": {
+"city": "Perris",
+"name": "Home Depot 6007",
+"state": "CA",
+"via": "UPS\u00ae Ground",
+"zip": "92571"
 },
 "1Z29706W0393275874": {
 "city": "EVANS",
@@ -28550,6 +28833,13 @@
 "via": "RF-SMART UPS Ground",
 "zip": "89131"
 },
+"1Z29706W0394526127": {
+"city": "Perris",
+"name": "Home Depot 6007",
+"state": "CA",
+"via": "UPS\u00ae Ground",
+"zip": "92571"
+},
 "1Z29706W0394527466": {
 "city": "Bellows Falls",
 "name": "Walgreen's Co. Store #19233 (Bellow Fall",
@@ -31512,6 +31802,13 @@
 "via": "RF-SMART UPS Ground",
 "zip": "21061"
 },
+"1Z29706W0395454275": {
+"city": "Oak Ridge",
+"name": "Billy  Manning",
+"state": "TN",
+"via": "RF-SMART UPS Ground",
+"zip": "37830"
+},
 "1Z29706W0395456531": {
 "city": "GREEN BAY",
 "name": "Walgreen's Co. Store # 3088 (Green, WI)",
@@ -33348,6 +33645,13 @@
 "via": "RF-SMART UPS Ground",
 "zip": "33155"
 },
+"1Z29706W0396014211": {
+"city": "Edmond",
+"name": "Kristi Ratz",
+"state": "OK",
+"via": "RF-SMART UPS Ground",
+"zip": "73013"
+},
 "1Z29706W0396014266": {
 "city": "Avon",
 "name": "Charlie's T-Shirts",
@@ -35015,6 +35319,13 @@
 "state": "CA",
 "via": "RF-SMART UPS Ground",
 "zip": "92618"
+},
+"1Z29706W0396525446": {
+"city": "Luckey",
+"name": "Home Depot 6707",
+"state": "OH",
+"via": "UPS\u00ae Ground",
+"zip": "43443"
 },
 "1Z29706W0396527720": {
 "city": "BIG BEAR LAKE",
@@ -40442,6 +40753,13 @@
 "via": "RF-SMART UPS Ground",
 "zip": "86323"
 },
+"1Z29706W0398180654": {
+"city": "Luckey",
+"name": "Home Depot 6707",
+"state": "OH",
+"via": "UPS\u00ae Ground",
+"zip": "43443"
+},
 "1Z29706W0398181859": {
 "city": "ABILENE",
 "name": "Walgreen's Co. Store #4875 (Abilene, TX)",
@@ -40889,6 +41207,13 @@
 "state": "IN",
 "via": "RF-SMART UPS Ground",
 "zip": "46383"
+},
+"1Z29706W0398338261": {
+"city": "Luckey",
+"name": "Home Depot 6707",
+"state": "OH",
+"via": "UPS\u00ae Ground",
+"zip": "43443"
 },
 "1Z29706W0398340285": {
 "city": "NORTH RICHLAND HILLS",
@@ -44848,6 +45173,13 @@
 "state": "NM",
 "via": "RF-SMART UPS Ground",
 "zip": "87124"
+},
+"1Z29706W0399624682": {
+"city": "Lacey",
+"name": "Home Depot 5832",
+"state": "WA",
+"via": "UPS\u00ae Ground",
+"zip": "98516"
 },
 "1Z29706W0399626475": {
 "city": "Zanesville",
@@ -119123,6 +119455,897 @@
 "via": "RF-SMART SmartPost parcel select",
 "zip": "33602"
 },
+"387042362654": {
+"city": "Island Park",
+"name": "Judith Duncan",
+"state": "NY",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "11558"
+},
+"387042407149": {
+"city": "Wayland",
+"name": "Thomas Grassia",
+"state": "MA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "01778"
+},
+"387043463568": {
+"city": "WILMORE",
+"name": "Stephen Danser",
+"promised": "2026-12-26",
+"state": "KY",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "40390"
+},
+"387043739344": {
+"city": "GEORGETOWN",
+"name": "Matheau Schmeltz",
+"promised": "2026-12-24",
+"state": "MA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "01833"
+},
+"387043856810": {
+"city": "DALLAS",
+"name": "Donna Derolf",
+"promised": "2026-12-24",
+"state": "PA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "18612"
+},
+"387043881340": {
+"city": "KITTY HAWK",
+"name": "Elizabeth Davenport",
+"promised": "2026-12-26",
+"state": "NC",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "27949"
+},
+"387044027510": {
+"city": "UHRICHSVILLE",
+"name": "LaTonya Ling",
+"promised": "2026-12-29",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "44683"
+},
+"387048341713": {
+"city": "Upper Chichester",
+"name": "Rich reinke",
+"state": "PA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "19061"
+},
+"387048446464": {
+"city": "Weslaco",
+"name": "Elena Rios",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "78596"
+},
+"387048527119": {
+"city": "Macedonia",
+"name": "Douglas B McGowan",
+"promised": "2026-12-29",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "44056"
+},
+"387048987538": {
+"city": "Jackson",
+"name": "Harold Brown Jr",
+"promised": "2026-12-26",
+"state": "MI",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "49202"
+},
+"387049441241": {
+"city": "CUYAHOGA FALLS",
+"name": "Daniel Steffens",
+"promised": "2026-12-26",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "44223"
+},
+"387049483719": {
+"city": "DELANO",
+"name": "Craig Kupfer",
+"promised": "2026-12-30",
+"state": "MN",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "55328"
+},
+"387151831494": {
+"city": "Frisco",
+"name": "James W. Peck",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "75035"
+},
+"387151915744": {
+"city": "Panama City",
+"name": "Janice Thomas",
+"state": "FL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "32404"
+},
+"387151994940": {
+"city": "Grandville",
+"name": "James Price",
+"state": "MI",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "49418"
+},
+"387152099039": {
+"city": "Kalamazoo",
+"name": "Tina C. Loveland",
+"state": "MI",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "49048"
+},
+"387152328284": {
+"city": "NEWPORT BEACH",
+"name": "Damien Lord",
+"promised": "2026-12-31",
+"state": "CA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "92660"
+},
+"387152532250": {
+"city": "YUCAIPA",
+"name": "richard collette",
+"promised": "2026-12-30",
+"state": "CA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "92399"
+},
+"387152722004": {
+"city": "COLUMBUS",
+"name": "Ruby Williams",
+"promised": "2026-12-29",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "43231"
+},
+"387152861931": {
+"city": "SOUTH EASTON",
+"name": "Sergio Quezada",
+"promised": "2026-12-24",
+"state": "MA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "02375"
+},
+"387152985195": {
+"city": "OLIVEHURST",
+"name": "Thomas Huston",
+"promised": "2026-12-31",
+"state": "CA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "95961"
+},
+"387153033947": {
+"city": "Seatonville",
+"name": "Cheryl Baetens",
+"promised": "2026-12-29",
+"state": "IL",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "61359"
+},
+"387153220920": {
+"city": "BANGOR",
+"name": "Noel C Kratzer",
+"promised": "2026-12-24",
+"state": "PA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "18013"
+},
+"387153255101": {
+"city": "KNAPP",
+"name": "jared clark",
+"promised": "2026-12-29",
+"state": "WI",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "54749"
+},
+"387153364793": {
+"city": "ELKIN",
+"name": "Bruce Hoopingarner",
+"promised": "2026-12-29",
+"state": "NC",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "28621"
+},
+"387153394307": {
+"city": "FOREST HILLS",
+"name": "WILLIAM KOHLSCHREIBER",
+"promised": "2026-12-24",
+"state": "NY",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "11375"
+},
+"387153529948": {
+"city": "COVINGTON",
+"name": "Jerry Sewell",
+"promised": "2026-12-29",
+"state": "KY",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "41015"
+},
+"387153720968": {
+"city": "ORLANDO",
+"name": "PHIL KUHN",
+"promised": "2026-12-29",
+"state": "FL",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "32810"
+},
+"387153930861": {
+"city": "MASSILLON",
+"name": "Marcella Doerflinger",
+"promised": "2026-12-29",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "44646"
+},
+"387154061370": {
+"city": "ASHLAND",
+"name": "Lori R Sparacio",
+"promised": "2026-12-26",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "44805"
+},
+"387154119541": {
+"city": "McAllen",
+"name": "Luis Garza",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "78504"
+},
+"387154193139": {
+"city": "Roslyn",
+"name": "James Vivelo",
+"state": "NY",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "11576"
+},
+"387154198244": {
+"city": "BLAINE",
+"name": "Holly Zahler",
+"promised": "2026-12-29",
+"state": "MN",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "55449"
+},
+"387154251547": {
+"city": "Spring",
+"name": "Debbie Sizemore",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "77386"
+},
+"387154311167": {
+"city": "Yonkers",
+"name": "benrock Bagos",
+"state": "NY",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "10701"
+},
+"387154316824": {
+"city": "ORTING",
+"name": "ANN M HOGOBOOM",
+"promised": "2026-12-31",
+"state": "WA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "98360"
+},
+"387154411104": {
+"city": "AUBURNDALE",
+"name": "Trina Anderson for Storied Furniture",
+"promised": "2026-12-29",
+"state": "FL",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "33823"
+},
+"387154469625": {
+"city": "Greensburg",
+"name": "william schaum",
+"state": "PA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "15601"
+},
+"387154568253": {
+"city": "Hanover Park",
+"name": "TJT Taylor",
+"state": "IL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "60133"
+},
+"387154724801": {
+"city": "Sylmar",
+"name": "Jeidy Herrera",
+"state": "CA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "91342"
+},
+"387154782414": {
+"city": "Indianapolis",
+"name": "Walter Baker",
+"state": "IN",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "46227"
+},
+"387154828236": {
+"city": "DENTON",
+"name": "Elizabeth Celis-Alvarez",
+"promised": "2026-12-29",
+"state": "TX",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "76201"
+},
+"387154892109": {
+"city": "Colonial Heights",
+"name": "Sean Barron",
+"state": "VA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "23834"
+},
+"387155092077": {
+"city": "Moreno Valley",
+"name": "Francisco Salcedo",
+"state": "CA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "92553"
+},
+"387156453993": {
+"city": "Westport",
+"name": "Brooke Mcguigan",
+"promised": "2026-12-24",
+"state": "MA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "02790"
+},
+"387156813453": {
+"city": "PARSIPPANY",
+"name": "Christine Vignali",
+"promised": "2026-12-24",
+"state": "NJ",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "07054"
+},
+"387157533019": {
+"city": "CHESTER SPRINGS",
+"name": "Debbie Reichert",
+"promised": "2026-12-24",
+"state": "PA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "19425"
+},
+"387157887782": {
+"city": "BRONX",
+"name": "Jorge romero",
+"promised": "2026-12-23",
+"state": "NY",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "10456"
+},
+"387158099942": {
+"city": "Troy",
+"name": "Marsha Dunn",
+"state": "IL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "62294"
+},
+"387158105334": {
+"city": "YOUNGSTOWN",
+"name": "Debi Chizmar",
+"promised": "2026-12-26",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "44515"
+},
+"387158220841": {
+"city": "Conneaut",
+"name": "Darlene Hritz",
+"state": "OH",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "44030"
+},
+"387158301562": {
+"city": "Holbrook",
+"name": "Michael Mercer",
+"state": "NY",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "11741"
+},
+"387158364512": {
+"city": "SAINT LOUIS",
+"name": "Jennifer Medina",
+"promised": "2026-12-30",
+"state": "MO",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "63103"
+},
+"387158504188": {
+"city": "Clarks Green",
+"name": "James Condo",
+"promised": "2026-12-26",
+"state": "PA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "18411"
+},
+"387159129382": {
+"city": "Wynantskill",
+"name": "Paul Giacomaro",
+"state": "NY",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "12198"
+},
+"387159189399": {
+"city": "New Braunfels",
+"name": "Howard Weliver",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "78130"
+},
+"387159234237": {
+"city": "Jasper",
+"name": "Karen Beatty",
+"promised": "2026-12-29",
+"state": "TX",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "75951"
+},
+"387159277950": {
+"city": "Durango",
+"name": "Front Desk",
+"state": "CO",
+"via": "RF-SMART FedEx Ground",
+"zip": "81301"
+},
+"387159377081": {
+"city": "Atlanta",
+"name": "Rafael Gonzalez",
+"state": "GA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "30349"
+},
+"387159434324": {
+"city": "Midlothian",
+"name": "Linda Viglietti",
+"state": "VA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "23113"
+},
+"387159646735": {
+"city": "TUCSON",
+"name": "Edward Grossman",
+"promised": "2026-12-30",
+"state": "AZ",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "85715"
+},
+"387159648201": {
+"city": "TUCSON",
+"name": "Edward Grossman",
+"promised": "2026-12-30",
+"state": "AZ",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "85715"
+},
+"387159817274": {
+"city": "Woodbridge",
+"name": "Eileen Hnkins",
+"state": "VA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "22193"
+},
+"387159931351": {
+"city": "boardman",
+"name": "Jeff Canzonetta",
+"state": "OH",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "44512"
+},
+"387160233061": {
+"city": "VIRGINIA BEACH",
+"name": "Karen Siegel",
+"promised": "2026-12-26",
+"state": "VA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "23464"
+},
+"387160455028": {
+"city": "PUEBLO",
+"name": "James W rumbold",
+"promised": "2026-12-30",
+"state": "CO",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "81007"
+},
+"387161419357": {
+"city": "Chicago",
+"name": "Michael Franklin",
+"state": "IL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "60643"
+},
+"387161526605": {
+"city": "Moline",
+"name": "amy koch",
+"state": "IL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "61265"
+},
+"387161639733": {
+"city": "Boston",
+"name": "Mark Conway",
+"state": "MA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "02131"
+},
+"387163408190": {
+"city": "Rockdale",
+"name": "Susie Pounders",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "76567"
+},
+"387163725250": {
+"city": "TEXARKANA",
+"name": "Alison Dickinson",
+"promised": "2026-12-29",
+"state": "AR",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "71854"
+},
+"387163808077": {
+"city": "ocala",
+"name": "mary lesocky",
+"state": "FL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "34470"
+},
+"387163903733": {
+"city": "DENVER",
+"name": "Victoria Paszel",
+"promised": "2026-12-30",
+"state": "CO",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "80204"
+},
+"387163992687": {
+"city": "Tacoma",
+"name": "Kathrynn Lyle",
+"state": "WA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "98403"
+},
+"387164069670": {
+"city": "Mission Hills",
+"name": "Don S Simpson",
+"promised": "2026-12-30",
+"state": "KS",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "66208"
+},
+"387164098161": {
+"city": "Peoria",
+"name": "Doug Anstett",
+"state": "AZ",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "85345"
+},
+"387164202675": {
+"city": "BATON ROUGE",
+"name": "Mary Bilyeu",
+"promised": "2026-12-29",
+"state": "LA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "70808"
+},
+"387164368579": {
+"city": "BRISTOW",
+"name": "Scott Stref",
+"promised": "2026-12-26",
+"state": "VA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "20136"
+},
+"387164523580": {
+"city": "SOUTH LYON",
+"name": "john collins",
+"promised": "2026-12-29",
+"state": "MI",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "48178"
+},
+"387164535506": {
+"city": "Loves park",
+"name": "Jessica Horgan",
+"promised": "2026-12-29",
+"state": "IL",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "61111"
+},
+"387164664354": {
+"city": "REDONDO BEACH",
+"name": "Isaac Naor",
+"promised": "2026-12-30",
+"state": "CA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "90278"
+},
+"387164704097": {
+"city": "Medford",
+"name": "Tracy O'Neil",
+"promised": "2026-12-24",
+"state": "MA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "02155"
+},
+"387164793136": {
+"city": "FREEHOLD",
+"name": "james torella",
+"promised": "2026-12-24",
+"state": "NJ",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "07728"
+},
+"387165017679": {
+"city": "SPRINGFIELD",
+"name": "sujey",
+"promised": "2026-12-24",
+"state": "MA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "01108"
+},
+"387165069963": {
+"city": "MESQUITE",
+"name": "Joseph Guy Seeklus",
+"promised": "2026-12-29",
+"state": "NV",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "89027"
+},
+"387165196320": {
+"city": "WINGDALE",
+"name": "louis sibilia",
+"promised": "2026-12-24",
+"state": "NY",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "12594"
+},
+"387165514239": {
+"city": "SUGAR LAND",
+"name": "alice cheng",
+"promised": "2026-12-29",
+"state": "TX",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "77479"
+},
+"387165690553": {
+"city": "FRANKLIN",
+"name": "JASON Doyle",
+"promised": "2026-12-24",
+"state": "NJ",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "07416"
+},
+"387165882274": {
+"city": "FRANKLIN LAKES",
+"name": "Chris Grano",
+"promised": "2026-12-24",
+"state": "NJ",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "07417"
+},
+"387166048376": {
+"city": "NEW PALTZ",
+"name": "Anthony F Stango",
+"promised": "2026-12-24",
+"state": "NY",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "12561"
+},
+"387166216516": {
+"city": "White Settlement",
+"name": "John Reese",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "76108"
+},
+"387166271781": {
+"city": "OCHLOCKNEE",
+"name": "Janice N Stokes",
+"promised": "2026-12-29",
+"state": "GA",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "31773"
+},
+"387166447348": {
+"city": "RAVENNA",
+"name": "Amy Kovacs",
+"promised": "2026-12-29",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "44266"
+},
+"387166918492": {
+"city": "Mahwah",
+"name": "Daniel Mc Geady",
+"state": "NJ",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "07430"
+},
+"387167101470": {
+"city": "North Dartmouth",
+"name": "Gail Lawrence",
+"state": "MA",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "02747"
+},
+"387167494887": {
+"city": "Lake Forest",
+"name": "James Athas",
+"state": "IL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "60045"
+},
+"387167656804": {
+"city": "Mount Dora",
+"name": "Joseph A Stinnett",
+"state": "FL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "32757"
+},
+"387167977822": {
+"city": "Williston",
+"name": "Robert Wolfe",
+"state": "VT",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "05495"
+},
+"387168066654": {
+"city": "Sandwich",
+"name": "Jack Kubica",
+"state": "IL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "60548"
+},
+"387168251473": {
+"city": "Lubbock",
+"name": "April Ballard",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "79423"
+},
+"387168339041": {
+"city": "Richmond",
+"name": "Vincent Chiu",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "77407"
+},
+"387168458955": {
+"city": "Houston",
+"name": "Mary Villarreal",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "77022"
+},
+"387168582128": {
+"city": "Auburndale",
+"name": "Raymond Sheldon",
+"state": "FL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "33823"
+},
+"387168806400": {
+"city": "Wheelersburg",
+"name": "Martin VanBibber",
+"promised": "2026-12-29",
+"state": "OH",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "45694"
+},
+"387168991189": {
+"city": "TUCSON",
+"name": "Dorothy E Bullington",
+"promised": "2026-12-30",
+"state": "AZ",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "85741"
+},
+"387169017365": {
+"city": "Salisbury",
+"name": "John Walls",
+"state": "NC",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "28146"
+},
+"387169300633": {
+"city": "ROTONDA WEST",
+"name": "Deborah McSweeney-Radigan",
+"promised": "2026-12-29",
+"state": "FL",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "33947"
+},
+"387169301283": {
+"city": "Scarborough",
+"name": "Denise Smith",
+"state": "ME",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "04074"
+},
+"387169459888": {
+"city": "ASHEVILLE",
+"name": "ELISE AMICO",
+"state": "NC",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "28805"
+},
+"387169605699": {
+"city": "Dayton",
+"name": "Anthony Peterka",
+"state": "OH",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "45410"
+},
+"387169648864": {
+"city": "FARMINGVILLE",
+"name": "JANE NOVO",
+"promised": "2026-12-24",
+"state": "NY",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "11738"
+},
+"387169670590": {
+"city": "Inkster",
+"name": "Brian Kacir",
+"state": "MI",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "48141"
+},
+"387169754531": {
+"city": "Loveland",
+"name": "Angi bartine",
+"state": "CO",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "80538"
+},
+"387169787463": {
+"city": "MIAMI",
+"name": "Isabelle Messica",
+"promised": "2026-12-29",
+"state": "FL",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "33180"
+},
+"387170743104": {
+"city": "FUQUAY VARINA",
+"name": "BRIAN STEPHENS",
+"promised": "2026-12-26",
+"state": "NC",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "27526"
+},
+"387170953431": {
+"city": "SAINT AUGUSTINE",
+"name": "JAN LOKENSGARD",
+"promised": "2026-12-29",
+"state": "FL",
+"via": "FedEx Home Delivery\u00ae",
+"zip": "32092"
+},
+"387170975881": {
+"city": "Toledo",
+"name": "Andrew Clarke",
+"state": "OH",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "43623"
+},
 "5539993406": {
 "city": "Aspen",
 "name": "Carl's Pharmacy",
@@ -120337,6 +121560,41 @@
 "state": "FL",
 "via": "RF-SMART SmartPost parcel select",
 "zip": "33602"
+},
+"61299992412022103010": {
+"city": "Peoria",
+"name": "Doug Anstett",
+"state": "AZ",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "85345"
+},
+"61299992412022103027": {
+"city": "Peoria",
+"name": "Doug Anstett",
+"state": "AZ",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "85345"
+},
+"61299992412022103133": {
+"city": "Houston",
+"name": "Mary Villarreal",
+"state": "TX",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "77022"
+},
+"61299992412022103157": {
+"city": "Auburndale",
+"name": "Raymond Sheldon",
+"state": "FL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "33823"
+},
+"61299992412022103164": {
+"city": "Auburndale",
+"name": "Raymond Sheldon",
+"state": "FL",
+"via": "RF-SMART SmartPost parcel select",
+"zip": "33823"
 },
 "80999419049": {
 "city": "Denver",
@@ -161039,6 +162297,14 @@
 "via": "RF-SMART USPS Ground Advantage",
 "zip": "95666"
 },
+"9436230109355003540721": {
+"city": "HEREFORD",
+"name": "Wallace g barnes",
+"promised": "2026-12-30",
+"state": "AZ",
+"via": "RF-SMART USPS Ground Advantage",
+"zip": "85615"
+},
 "9436236208192274595850": {
 "city": "St. THOMAS",
 "name": "Beverly Hodge",
@@ -163587,5 +164853,5 @@
 "zip": "06810"
 }
 },
-"updated": "2026-12-18T11:46:02"
+"updated": "2026-12-21T11:45:15"
 }
