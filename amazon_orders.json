@@ -1,5 +1,5 @@
 {
-"count": 10549,
+"count": 10561,
 "orders": {
 "SO780298": {
 "amount": "47.91",
@@ -52745,8 +52745,68 @@
 "amount": "37.94",
 "customer": "gustavo zubero",
 "order_date": "12/22/2026"
+},
+"SO807446": {
+"amount": "34.99",
+"customer": "canan, Kimberly j",
+"order_date": "12/22/2026"
+},
+"SO807450": {
+"amount": "37.94",
+"customer": "Fogle, Tyson",
+"order_date": "12/22/2026"
+},
+"SO807454": {
+"amount": "37.94",
+"customer": "hartsell, Joe S",
+"order_date": "12/22/2026"
+},
+"SO807462": {
+"amount": "113.82",
+"customer": "Evans, Linda",
+"order_date": "12/22/2026"
+},
+"SO807467": {
+"amount": "31.94",
+"customer": "Wood, Chris",
+"order_date": "12/23/2026"
+},
+"SO807477": {
+"amount": "37.94",
+"customer": "Avron, Gordon H",
+"order_date": "12/23/2026"
+},
+"SO807478": {
+"amount": "29.91",
+"customer": "January23slater@gmail.com, January23slater@gmail.com",
+"order_date": "12/23/2026"
+},
+"SO807479": {
+"amount": "227.64",
+"customer": "Taylor, Mark",
+"order_date": "12/23/2026"
+},
+"SO807481": {
+"amount": "34.99",
+"customer": "Leggett, David a",
+"order_date": "12/23/2026"
+},
+"SO807482": {
+"amount": "31.94",
+"customer": "Whitt, Terry L",
+"order_date": "12/23/2026"
+},
+"SO807495": {
+"amount": "31.94",
+"customer": "Sovis, Jordan",
+"order_date": "12/23/2026"
+},
+"SO807580": {
+"amount": "31.94",
+"customer": "Cole, Roger",
+"order_date": "12/23/2026"
 }
 },
 "source": "NetSuite: Amazon Orders Pending Fulfillment",
-"updated": "2026-12-22T11:45:10"
+"updated": "2026-12-23T11:45:19"
 }
