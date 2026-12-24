@@ -1,5 +1,5 @@
 {
-"count": 10561,
+"count": 10562,
 "orders": {
 "SO780298": {
 "amount": "47.91",
@@ -52805,8 +52805,13 @@
 "amount": "31.94",
 "customer": "Cole, Roger",
 "order_date": "12/23/2026"
+},
+"SO807704": {
+"amount": "37.94",
+"customer": "Benzak, Barbara",
+"order_date": "12/24/2026"
 }
 },
 "source": "NetSuite: Amazon Orders Pending Fulfillment",
-"updated": "2026-12-23T11:45:19"
+"updated": "2026-12-24T11:45:18"
 }
